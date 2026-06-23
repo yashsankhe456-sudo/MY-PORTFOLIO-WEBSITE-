@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Portfolio",
+  "description": "A premium, responsive, and highly interactive 3D developer portfolio website featuring custom cursor animations, 3D CSS effects, and buttery-smooth page transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

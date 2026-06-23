@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;450;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --color-artistic-accent: #CCFF00;
+  --color-artistic-bg: #0F0F0F;
+  --color-artistic-text: #F5F5F5;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem; /* 64px for sticky navbar */
+  background-color: #0F0F0F;
+  color: #F5F5F5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0F0F0F;
+  font-family: var(--font-sans);
+}
+
+/* Custom Premium Thin Scrollbar in Artistic Style */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0F0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626; /* Dark gray */
+  border: 1px solid #0F0F0F;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CCFF00; /* Neon Lime */
+}
+
+/* Custom Text Selection Highlight with Accent neon tone */
+::selection {
+  background: rgba(204, 255, 0, 0.2); /* #CCFF00 20% */
+  color: #CCFF00;
+}
+
+/* Touch Device Support: Disable custom cursors on touchscreen */
+@media (pointer: coarse) {
+  #custom-cursor-dot, #custom-cursor-follower {
+    display: none !important;
+  }
+}
